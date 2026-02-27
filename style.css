@@ -1,0 +1,76 @@
+/* style.css */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  font-family: Arial, sans-serif;
+}
+
+.box {
+  background-color: pink;
+  padding: 40px;
+  border-radius: 20px;
+  margin: 0 auto;
+  width: 95%; /* Adjustable width of the pink box */
+  max-width: 1200px;
+}
+
+/* This is the magic part: Never wraps, always horizontal */
+.horizontal-flow {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap; /* Forces one single line */
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.label-text {
+  font-weight: bold;
+  white-space: nowrap; /* Keeps words on one line */
+  margin-bottom: 0;
+}
+
+.input-field {
+  border: 2px solid #555;
+  padding: 8px;
+  border-radius: 5px;
+  background-color: white;
+  height: 45px;
+  flex: 1;      /* Makes both boxes grow/shrink equally */
+  min-width: 0; /* Allows shrinking below default size */
+}
+
+.operator-field {
+  border: 2px solid #555;
+  border-radius: 5px;
+  background-color: white;
+  height: 45px;
+  width: 70px;
+  flex-shrink: 0; /* Prevents the combobox from getting squished */
+}
+
+.btn-solve {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 50px;
+  font-weight: bold;
+  border-radius: 5px;
+  box-shadow: 0 4px #1e7e34;
+}
+
+.btn-solve:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px #1e7e34;
+}
+
+.result-container {
+  background-color: #222;
+  color: #ffc107;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
